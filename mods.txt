@@ -1,0 +1,14 @@
+# GTA V Mod Switch - your own list
+#
+# The script already knows the common mod files (.asi, Script Hook V, ReShade, ENB,
+# OpenIV/OpenRPF, the mods and scripts folders, RAGE Plugin Hook, ...).
+# Add anything else here: one file or folder name per line, wildcards (*) are allowed.
+# Only names directly in the game folder count.
+#
+#   MyMod.dll
+#   MyModFolder
+#   SomeTool*.ini
+#
+# Lines starting with ! are NEVER moved, even if they look like a mod:
+#
+#   !d3d11.dll
